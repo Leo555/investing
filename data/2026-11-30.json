@@ -2,10 +2,10 @@
   "date": "2026-11-30",
   "dataDate": "2026-11-27",
   "forecastDate": "2026-11-30",
-  "timestamp": "2026-11-28T17:54:56.828099+08:00",
+  "timestamp": "2026-11-30T19:14:02.599718+08:00",
   "marketStatus": "closed",
   "overallSentiment": "neutral",
-  "sentimentScore": -10,
+  "sentimentScore": -8,
   "nasdaq": {
     "symbol": "^IXIC",
     "name": "NASDAQ Composite",
@@ -373,10 +373,9 @@
     ]
   },
   "indicators": {
-    "vix": 23.81,
-    "vixChange": -2.99,
+    "vix": 23.38,
+    "vixChange": -0.43,
     "vixHistory": [
-      18.44,
       17.31,
       16.68,
       19.03,
@@ -405,14 +404,14 @@
       26.36,
       28.29,
       26.8,
-      23.81
+      23.81,
+      23.38
     ],
-    "vixHistoryStart": "2026-10-19",
-    "vixHistoryEnd": "2026-11-27",
-    "dxy": 104.01,
-    "dxyChange": 0.34,
+    "vixHistoryStart": "2026-10-20",
+    "vixHistoryEnd": "2026-11-30",
+    "dxy": 104.3,
+    "dxyChange": 0.29,
     "dxyHistory": [
-      101.84,
       101.98,
       101.73,
       101.78,
@@ -441,10 +440,11 @@
       104.32,
       103.81,
       103.67,
-      104.01
+      104.01,
+      104.3
     ],
-    "dxyHistoryStart": "2026-10-16",
-    "dxyHistoryEnd": "2026-11-27",
+    "dxyHistoryStart": "2026-10-19",
+    "dxyHistoryEnd": "2026-11-30",
     "us10y": 4.94,
     "us10yChange": 0.09,
     "us10yHistory": [
@@ -517,10 +517,9 @@
     ],
     "us2yHistoryStart": "2026-10-16",
     "us2yHistoryEnd": "2026-11-27",
-    "gold": 3639.6,
-    "goldChange": 103.8,
+    "gold": 3691.3,
+    "goldChange": 51.7,
     "goldHistory": [
-      4181.1,
       4160.1,
       4142.6,
       4150.0,
@@ -549,14 +548,14 @@
       3651.4,
       3561.9,
       3535.8,
-      3639.6
+      3639.6,
+      3691.3
     ],
-    "goldHistoryStart": "2026-10-16",
-    "goldHistoryEnd": "2026-11-27",
-    "oil": 83.08,
-    "oilChange": -0.6,
+    "goldHistoryStart": "2026-10-19",
+    "goldHistoryEnd": "2026-11-30",
+    "oil": 83.91,
+    "oilChange": 0.83,
     "oilHistory": [
-      101.41,
       103.66,
       101.79,
       97.15,
@@ -585,15 +584,14 @@
       80.17,
       82.05,
       83.68,
-      83.08
+      83.08,
+      83.91
     ],
-    "oilHistoryStart": "2026-10-16",
-    "oilHistoryEnd": "2026-11-27",
-    "btc": 59519.41,
-    "btcChange": -186.55,
+    "oilHistoryStart": "2026-10-19",
+    "oilHistoryEnd": "2026-11-30",
+    "btc": 59693.66,
+    "btcChange": 326.05,
     "btcHistory": [
-      76871.75,
-      77498.6,
       77782.52,
       76780.73,
       77813.11,
@@ -621,15 +619,15 @@
       60047.36,
       60478.23,
       59705.96,
-      59519.41
+      59376.0,
+      59367.61,
+      59693.66
     ],
-    "btcHistoryStart": "2026-10-29",
-    "btcHistoryEnd": "2026-11-28",
-    "eth": 1650.3,
-    "ethChange": -5.33,
+    "btcHistoryStart": "2026-10-31",
+    "btcHistoryEnd": "2026-11-30",
+    "eth": 1664.22,
+    "ethChange": 25.93,
     "ethHistory": [
-      2233.57,
-      2253.01,
       2258.93,
       2251.87,
       2291.19,
@@ -657,10 +655,12 @@
       1685.01,
       1691.55,
       1655.63,
-      1650.3
+      1646.29,
+      1638.29,
+      1664.22
     ],
-    "ethHistoryStart": "2026-10-29",
-    "ethHistoryEnd": "2026-11-28"
+    "ethHistoryStart": "2026-10-31",
+    "ethHistoryEnd": "2026-11-30"
   },
   "sectors": [
     {
@@ -721,99 +721,115 @@
   ],
   "news": [
     {
-      "title": "If A Stock Market Crash Is Coming, Warren Buffett Says This Is the Smartest Move You Can Make",
-      "summary": "When the Oracle of Omaha speaks, it can pay to listen.",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
+      "summary": "Investor sentiment improved following the S&P 500's best week since April 2025.",
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/11/28/if-a-stock-market-crash-is-coming-warren-buffett-s/?.tsrc=rss",
-      "publishedAt": "Sat, 28 Nov 2026 08:20:00 +0000",
-      "sentiment": "negative"
-    },
-    {
-      "title": "After an S&P 500 Correction, Your Money Could Double in 4 Years. Stock Market History Shows Reasons for Hope.",
-      "summary": "Analysis of S&P 500 historical returns shows: the stock market often delivers above-average returns right after its biggest declines.",
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/11/28/after-an-s-and-p-500-correction-your-money-could-double-in-4-years-stock-market-history-shows-reasons-for-hope/?.tsrc=rss",
-      "publishedAt": "Sat, 28 Nov 2026 07:48:02 +0000",
-      "sentiment": "negative"
-    },
-    {
-      "title": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-      "summary": "The Fed is sending a message to stock investors, and Wall Street is starting to listen.",
-      "source": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/stocks/the-federal-reserve-sends-a-troubling-signal-to-sp-500-investors?.tsrc=rss",
-      "publishedAt": "Sat, 28 Nov 2026 02:37:00 +0000",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus",
-      "summary": "Meanwhile, the Dow Jones index recorded its best week since October 2022.",
-      "source": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss",
-      "publishedAt": "Fri, 27 Nov 2026 21:29:46 +0000",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html?.tsrc=rss",
+      "publishedAt": "Mon, 30 Nov 2026 09:05:24 +0000",
       "sentiment": "positive"
     },
     {
-      "title": "Take This Quick Test to See How Much You Could Lose if the Stock Market Returns to 'Normal'",
-      "summary": "The S&P 500 has had a whale of a decade so far. What happens if the artificial, AI-driven, mega-cap momentum finally exhausts itself?",
+      "title": "Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus",
+      "summary": "Wall Street enters the new week after a broad rally, with investors eyeing Nvidia CEO Jensen Huang’s Senate testimony.",
       "source": "Yahoo Finance",
-      "url": "https://www.barchart.com/story/news/9037341/take-this-quick-test-to-see-how-much-you-could-lose-if-the-stock-market-returns-to-normal?.tsrc=rss",
-      "publishedAt": "Fri, 27 Nov 2026 21:09:47 +0000",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "publishedAt": "Fri, 27 Nov 2026 22:00:57 GMT",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "summary": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "publishedAt": "Fri, 27 Nov 2026 15:52:00 GMT",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-rise-as-tech-stocks-extend-gains-nvda-skhy-mrvl-sndk-in-focus/cNR4aSiR9FL?.tsrc=rss",
+      "publishedAt": "Mon, 30 Nov 2026 10:25:41 +0000",
       "sentiment": "positive"
     },
     {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+      "title": "AI Rebound Gathers Steam After Tech Stocks’ Best Black Friday Since 2000",
+      "summary": "Good morning and happy Cyber Monday.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/914b7c9e-61bd-31ac-bb30-419beb0bc844/ai-rebound-gathers-steam.html?.tsrc=rss",
+      "publishedAt": "Mon, 30 Nov 2026 09:46:37 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Stock Market News for Nov 30, 2026",
+      "summary": "Wall Street finished higher on Friday during the Thanksgiving-shortened week, although concerns over AI spending and the Fed's next policy move persisted.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-30-093200303.html?.tsrc=rss",
+      "publishedAt": "Mon, 30 Nov 2026 09:32:00 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "3 Stocks Up More Than 20% This Year That I Think Are Still Buys",
+      "summary": "Two of these winners lost around half their value after June, while their businesses kept growing.",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/11/30/3-stocks-up-more-than-20-this-year-that-i-think-are-still-buys/?.tsrc=rss",
+      "publishedAt": "Mon, 30 Nov 2026 08:47:02 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "publishedAt": "Fri, 27 Nov 2026 13:21:56 GMT",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "publishedAt": "Mon, 30 Nov 2026 10:12:49 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "publishedAt": "Mon, 30 Nov 2026 10:30:01 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+      "summary": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+      "publishedAt": "Mon, 30 Nov 2026 11:00:01 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+      "publishedAt": "Mon, 30 Nov 2026 07:27:33 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+      "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "publishedAt": "Mon, 30 Nov 2026 11:08:28 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "publishedAt": "Mon, 30 Nov 2026 10:15:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental",
+      "summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
+      "publishedAt": "Mon, 30 Nov 2026 10:02:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
+      "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
+      "publishedAt": "Mon, 30 Nov 2026 10:01:00 GMT",
       "sentiment": "negative"
     },
     {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "summary": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "publishedAt": "Sat, 28 Nov 2026 06:00:01 GMT",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+      "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+      "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "publishedAt": "Sat, 28 Nov 2026 00:00:00 GMT",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "publishedAt": "Fri, 27 Nov 2026 23:30:00 GMT",
+      "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "publishedAt": "Mon, 30 Nov 2026 05:01:00 GMT",
       "sentiment": "neutral"
     },
     {
@@ -821,27 +837,11 @@
       "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "publishedAt": "Fri, 27 Nov 2026 23:15:00 GMT",
+      "publishedAt": "Mon, 30 Nov 2026 03:30:00 GMT",
       "sentiment": "negative"
-    },
-    {
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "publishedAt": "Fri, 27 Nov 2026 20:16:00 GMT",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-      "summary": "Medicare Advantage is starting to lose its all-in-one benefit.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-      "publishedAt": "Fri, 27 Nov 2026 19:55:00 GMT",
-      "sentiment": "neutral"
     }
   ],
-  "fearGreedIndex": 10,
+  "fearGreedIndex": 19,
   "valuation": {
     "sp500": {
       "pe": 23.17,
