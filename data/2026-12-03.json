@@ -1,0 +1,877 @@
+{
+  "date": "2026-12-03",
+  "dataDate": "2026-12-02",
+  "forecastDate": "2026-12-03",
+  "timestamp": "2026-12-03T08:00:13.879212+08:00",
+  "marketStatus": "closed",
+  "overallSentiment": "bullish",
+  "sentimentScore": 27,
+  "nasdaq": {
+    "symbol": "^IXIC",
+    "name": "NASDAQ Composite",
+    "price": 24689.01,
+    "change": -111.04,
+    "changePercent": -0.45,
+    "tradingDate": "2026-12-02",
+    "open": 24681.47,
+    "high": 24782.67,
+    "low": 24551.68,
+    "previousClose": 24800.05,
+    "volume": 7560574000,
+    "avgVolume": 9882236200,
+    "yearHigh": 27722.75,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 20690.25,
+    "yearLowDate": "2026-03-30",
+    "pe": 27.44,
+    "marketCap": null,
+    "sma20": 24509.51,
+    "sma50": 25794.5,
+    "sma200": null,
+    "rsi14": 43.9,
+    "macdLine": -408.7846,
+    "macdSignal": -585.5975,
+    "macdHistogram": 176.8129,
+    "bollingerUpper": 25949.06,
+    "bollingerMiddle": 24509.51,
+    "bollingerLower": 23069.96,
+    "atr14": 725.13,
+    "priceHistory": [
+      {
+        "date": "2026-10-21",
+        "close": 26702.86,
+        "volume": 7818990000
+      },
+      {
+        "date": "2026-10-22",
+        "close": 26008.86,
+        "volume": 9012120000
+      },
+      {
+        "date": "2026-10-23",
+        "close": 25955.34,
+        "volume": 6554790000
+      },
+      {
+        "date": "2026-10-26",
+        "close": 26169.38,
+        "volume": 7402660000
+      },
+      {
+        "date": "2026-10-27",
+        "close": 26477.81,
+        "volume": 7914230000
+      },
+      {
+        "date": "2026-10-28",
+        "close": 26549.85,
+        "volume": 7985070000
+      },
+      {
+        "date": "2026-10-29",
+        "close": 26184.72,
+        "volume": 7405880000
+      },
+      {
+        "date": "2026-10-30",
+        "close": 25437.0,
+        "volume": 9068930000
+      },
+      {
+        "date": "2026-11-02",
+        "close": 25164.31,
+        "volume": 9146120000
+      },
+      {
+        "date": "2026-11-03",
+        "close": 25372.01,
+        "volume": 8347090000
+      },
+      {
+        "date": "2026-11-04",
+        "close": 25736.51,
+        "volume": 9953250000
+      },
+      {
+        "date": "2026-11-05",
+        "close": 24315.0,
+        "volume": 12833900000
+      },
+      {
+        "date": "2026-11-06",
+        "close": 24579.43,
+        "volume": 10621670000
+      },
+      {
+        "date": "2026-11-09",
+        "close": 25253.14,
+        "volume": 9188050000
+      },
+      {
+        "date": "2026-11-10",
+        "close": 25065.87,
+        "volume": 8145710000
+      },
+      {
+        "date": "2026-11-11",
+        "close": 25466.19,
+        "volume": 11210960000
+      },
+      {
+        "date": "2026-11-12",
+        "close": 25366.09,
+        "volume": 10336740000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 25136.27,
+        "volume": 8691350000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 24509.76,
+        "volume": 9208530000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 24328.38,
+        "volume": 9679270000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 24429.88,
+        "volume": 8260670000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 23879.2,
+        "volume": 10558810000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 22617.73,
+        "volume": 12469600000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 24089.56,
+        "volume": 11346040000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 23733.54,
+        "volume": 9222160000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 23585.8,
+        "volume": 11362660000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 24129.5,
+        "volume": 5545100000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 24479.21,
+        "volume": 11946120000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 24800.05,
+        "volume": 9503560000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 24689.01,
+        "volume": 7560574000
+      }
+    ]
+  },
+  "sp500": {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "price": 7401.26,
+    "change": -2.94,
+    "changePercent": -0.04,
+    "tradingDate": "2026-12-02",
+    "open": 7390.68,
+    "high": 7427.36,
+    "low": 7381.75,
+    "previousClose": 7404.2,
+    "volume": 2947009000,
+    "avgVolume": 5398393950,
+    "yearHigh": 7844.52,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 6316.91,
+    "yearLowDate": "2026-03-30",
+    "pe": 23.51,
+    "marketCap": null,
+    "sma20": 7374.96,
+    "sma50": 7575.13,
+    "sma200": null,
+    "rsi14": 41.7,
+    "macdLine": -79.1551,
+    "macdSignal": -112.3155,
+    "macdHistogram": 33.1604,
+    "bollingerUpper": 7735.04,
+    "bollingerMiddle": 7374.96,
+    "bollingerLower": 7014.88,
+    "atr14": 155.94,
+    "priceHistory": [
+      {
+        "date": "2026-10-21",
+        "close": 7757.17,
+        "volume": 4921480000
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7663.43,
+        "volume": 5972620000
+      },
+      {
+        "date": "2026-10-23",
+        "close": 7623.68,
+        "volume": 5062330000
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7676.77,
+        "volume": 5838070000
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6,
+        "volume": 5160120000
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98,
+        "volume": 5466960000
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39,
+        "volume": 5827600000
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07,
+        "volume": 6149170000
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4,
+        "volume": 5712790000
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92,
+        "volume": 5481240000
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62,
+        "volume": 7390830000
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73,
+        "volume": 7654840000
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86,
+        "volume": 5701900000
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94,
+        "volume": 5819360000
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93,
+        "volume": 5056350000
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38,
+        "volume": 4493200000
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4,
+        "volume": 4693040000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67,
+        "volume": 4372990000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59,
+        "volume": 5152460000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53,
+        "volume": 5165100000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63,
+        "volume": 5388180000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83,
+        "volume": 5692800000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39,
+        "volume": 6679680000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17,
+        "volume": 5608530000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09,
+        "volume": 5244060000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78,
+        "volume": 5520150000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49,
+        "volume": 2936150000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73,
+        "volume": 6776830000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2,
+        "volume": 5674420000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26,
+        "volume": 2947009000
+      }
+    ]
+  },
+  "indicators": {
+    "vix": 18.38,
+    "vixChange": -0.88,
+    "vixHistory": [
+      19.03,
+      19.45,
+      18.39,
+      17.52,
+      16.91,
+      17.2,
+      19.42,
+      21.15,
+      20.83,
+      16.61,
+      28.18,
+      25.64,
+      19.92,
+      19.46,
+      17.49,
+      18.7,
+      19.3,
+      22.91,
+      25.46,
+      24.56,
+      28.44,
+      35.89,
+      26.62,
+      26.36,
+      28.29,
+      26.8,
+      23.81,
+      21.96,
+      19.26,
+      18.38
+    ],
+    "vixHistoryStart": "2026-10-22",
+    "vixHistoryEnd": "2026-12-02",
+    "dxy": 104.84,
+    "dxyChange": 0.12,
+    "dxyHistory": [
+      101.78,
+      101.61,
+      101.81,
+      101.96,
+      102.32,
+      102.19,
+      102.04,
+      101.88,
+      101.75,
+      101.87,
+      101.51,
+      101.55,
+      102.3,
+      101.65,
+      102.23,
+      102.91,
+      103.17,
+      103.41,
+      103.55,
+      103.49,
+      103.86,
+      103.9,
+      103.81,
+      104.32,
+      103.81,
+      103.67,
+      104.01,
+      104.39,
+      104.72,
+      104.84
+    ],
+    "dxyHistoryStart": "2026-10-21",
+    "dxyHistoryEnd": "2026-12-02",
+    "us10y": 5.08,
+    "us10yChange": 0.03,
+    "us10yHistory": [
+      5.15,
+      4.95,
+      4.99,
+      4.99,
+      4.99,
+      5.05,
+      4.99,
+      4.93,
+      4.89,
+      4.95,
+      4.89,
+      4.84,
+      4.86,
+      4.86,
+      4.98,
+      5.0,
+      5.1,
+      5.15,
+      5.12,
+      5.1,
+      5.07,
+      5.05,
+      4.91,
+      4.92,
+      4.9,
+      4.85,
+      4.94,
+      4.92,
+      5.05,
+      5.08
+    ],
+    "us10yHistoryStart": "2026-10-21",
+    "us10yHistoryEnd": "2026-12-02",
+    "us2y": 4.22,
+    "us2yChange": 0.01,
+    "us2yHistory": [
+      4.06,
+      4.02,
+      4.03,
+      4.03,
+      4.04,
+      3.99,
+      4.0,
+      3.97,
+      3.98,
+      4.03,
+      4.03,
+      3.99,
+      4.0,
+      4.03,
+      4.11,
+      4.11,
+      4.13,
+      4.12,
+      4.12,
+      4.14,
+      4.14,
+      4.15,
+      4.12,
+      4.15,
+      4.17,
+      4.16,
+      4.15,
+      4.15,
+      4.21,
+      4.22
+    ],
+    "us2yHistoryStart": "2026-10-21",
+    "us2yHistoryEnd": "2026-12-02",
+    "gold": 3671.7,
+    "goldChange": 44.0,
+    "goldHistory": [
+      4150.0,
+      4060.4,
+      4007.9,
+      4038.4,
+      4074.6,
+      4051.6,
+      4031.4,
+      3898.9,
+      3969.6,
+      3940.4,
+      4073.0,
+      4113.5,
+      4074.9,
+      4114.5,
+      4030.2,
+      4000.5,
+      3885.3,
+      3886.3,
+      3853.0,
+      3864.2,
+      3741.9,
+      3685.5,
+      3515.4,
+      3651.4,
+      3561.9,
+      3535.8,
+      3639.6,
+      3665.8,
+      3627.7,
+      3671.7
+    ],
+    "goldHistoryStart": "2026-10-21",
+    "goldHistoryEnd": "2026-12-02",
+    "oil": 87.25,
+    "oilChange": 0.84,
+    "oilHistory": [
+      97.15,
+      99.47,
+      103.27,
+      101.76,
+      99.9,
+      102.78,
+      102.0,
+      104.12,
+      96.46,
+      96.09,
+      88.12,
+      90.52,
+      90.83,
+      86.85,
+      86.04,
+      86.53,
+      88.74,
+      88.56,
+      85.72,
+      86.01,
+      83.26,
+      83.21,
+      83.98,
+      80.17,
+      82.05,
+      83.68,
+      83.08,
+      82.4,
+      86.41,
+      87.25
+    ],
+    "oilHistoryStart": "2026-10-21",
+    "oilHistoryEnd": "2026-12-02",
+    "btc": 58880.53,
+    "btcChange": -924.81,
+    "btcHistory": [
+      77813.11,
+      80668.65,
+      75663.45,
+      75850.44,
+      75695.54,
+      74405.67,
+      75181.66,
+      73625.15,
+      73849.0,
+      71340.79,
+      68207.55,
+      63499.56,
+      65213.89,
+      65275.13,
+      64671.74,
+      62181.04,
+      62126.33,
+      59056.19,
+      60049.88,
+      61011.52,
+      61177.3,
+      59898.14,
+      60047.36,
+      60478.23,
+      59705.96,
+      59376.0,
+      59367.61,
+      59263.95,
+      59805.34,
+      58880.53
+    ],
+    "btcHistoryStart": "2026-11-03",
+    "btcHistoryEnd": "2026-12-02",
+    "eth": 1645.54,
+    "ethChange": -16.01,
+    "ethHistory": [
+      2291.19,
+      2434.86,
+      2229.05,
+      2236.1,
+      2232.01,
+      2126.85,
+      2132.84,
+      2046.26,
+      2054.19,
+      2012.16,
+      1922.76,
+      1743.75,
+      1827.38,
+      1826.88,
+      1813.03,
+      1755.71,
+      1759.19,
+      1619.74,
+      1678.04,
+      1716.5,
+      1710.55,
+      1682.95,
+      1685.01,
+      1691.55,
+      1655.63,
+      1646.29,
+      1638.29,
+      1659.29,
+      1661.55,
+      1645.54
+    ],
+    "ethHistoryStart": "2026-11-03",
+    "ethHistoryEnd": "2026-12-02"
+  },
+  "sectors": [
+    {
+      "name": "医疗",
+      "symbol": "XLV",
+      "changePercent": 1.69
+    },
+    {
+      "name": "公用事业",
+      "symbol": "XLU",
+      "changePercent": 1.39
+    },
+    {
+      "name": "日常消费品",
+      "symbol": "XLP",
+      "changePercent": 1.27
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "changePercent": 0.87
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "changePercent": 0.65
+    },
+    {
+      "name": "房地产",
+      "symbol": "XLRE",
+      "changePercent": 0.53
+    },
+    {
+      "name": "工业",
+      "symbol": "XLI",
+      "changePercent": 0.51
+    },
+    {
+      "name": "消费",
+      "symbol": "XLY",
+      "changePercent": -0.04
+    },
+    {
+      "name": "材料",
+      "symbol": "XLB",
+      "changePercent": -0.27
+    },
+    {
+      "name": "通信",
+      "symbol": "XLC",
+      "changePercent": -0.29
+    },
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "changePercent": -0.89
+    }
+  ],
+  "news": [
+    {
+      "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+      "summary": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "publishedAt": "Wed, 02 Dec 2026 23:40:01 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Healthcare Shines, Helping Dow Notch a 7-Day Gain",
+      "summary": "The Dow Jones Industrial Average was the standout index on an otherwise quiet day for stocks, marking its seventh-straight session of gains.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/16465145-3d13-3608-b76d-183b0aad1d8e/healthcare-shines%2C-helping.html?.tsrc=rss",
+      "publishedAt": "Wed, 02 Dec 2026 22:54:41 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "BC-Select Stock Indices",
+      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Wednesday, December 02. Change High Low  Dow Jones 15 Utilities 1129.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223012745.html?.tsrc=rss",
+      "publishedAt": "Wed, 02 Dec 2026 22:30:12 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Why American Airlines (AAL) Dipped More Than Broader Market Today",
+      "summary": "In the most recent trading session, American Airlines (AAL) closed at $12.45, indicating a -1.11% shift from the previous trading day.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-aal-dipped-221502501.html?.tsrc=rss",
+      "publishedAt": "Wed, 02 Dec 2026 22:15:02 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Steel Dynamics (STLD) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "summary": "Steel Dynamics (STLD) concluded the recent trading session at $221.51, signifying a -2.75% move from its prior day's close.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/steel-dynamics-stld-falls-more-221502356.html?.tsrc=rss",
+      "publishedAt": "Wed, 02 Dec 2026 22:15:02 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "publishedAt": "Wed, 02 Dec 2026 23:09:21 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "publishedAt": "Wed, 02 Dec 2026 23:59:42 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+      "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "publishedAt": "Wed, 02 Dec 2026 23:16:08 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "publishedAt": "Wed, 02 Dec 2026 22:18:49 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "summary": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "publishedAt": "Wed, 02 Dec 2026 20:08:44 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+      "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "publishedAt": "Wed, 02 Dec 2026 23:03:00 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+      "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+      "publishedAt": "Wed, 02 Dec 2026 22:21:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "publishedAt": "Wed, 02 Dec 2026 22:18:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "publishedAt": "Wed, 02 Dec 2026 21:53:00 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "publishedAt": "Wed, 02 Dec 2026 21:49:00 GMT",
+      "sentiment": "neutral"
+    }
+  ],
+  "fearGreedIndex": 13,
+  "valuation": {
+    "sp500": {
+      "pe": 23.51,
+      "forwardPE": 21.37,
+      "pePercentile1y": 53,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 14,
+      "peRangeHigh": 35,
+      "drawdown52w": -5.47,
+      "high52w": 781.62,
+      "drawdownATH": -5.47,
+      "allTimeHigh": 781.62,
+      "currentPrice": 738.86
+    },
+    "nasdaq": {
+      "pe": 27.44,
+      "forwardPE": 23.86,
+      "pePercentile1y": 45,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 18,
+      "peRangeHigh": 45,
+      "drawdown52w": -12.66,
+      "high52w": 762.86,
+      "drawdownATH": -12.66,
+      "allTimeHigh": 762.86,
+      "currentPrice": 666.26
+    }
+  },
+  "advanceDeclineRatio": null,
+  "putCallRatio": null
+}
