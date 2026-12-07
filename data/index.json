@@ -1,15 +1,15 @@
 [
   {
     "date": "2026-12-07",
-    "overallSentiment": "neutral",
-    "sentimentScore": -11,
+    "overallSentiment": "bearish",
+    "sentimentScore": -17,
     "nasdaqPrice": 24186.78,
     "nasdaqChange": -586.24,
     "nasdaqChangePercent": -2.37,
     "sp500Price": 7297.07,
     "sp500Change": -108.91,
     "sp500ChangePercent": -1.47,
-    "vix": 21.67,
+    "vix": 22.03,
     "newsCount": 15
   },
   {
