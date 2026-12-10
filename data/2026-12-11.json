@@ -1,0 +1,877 @@
+{
+  "date": "2026-12-11",
+  "dataDate": "2026-12-10",
+  "forecastDate": "2026-12-11",
+  "timestamp": "2026-12-11T00:31:24.468795+08:00",
+  "marketStatus": "closed",
+  "overallSentiment": "bearish",
+  "sentimentScore": -21,
+  "nasdaq": {
+    "symbol": "^IXIC",
+    "name": "NASDAQ Composite",
+    "price": 23660.11,
+    "change": -403.27,
+    "changePercent": -1.68,
+    "tradingDate": "2026-12-10",
+    "open": 23872.02,
+    "high": 24194.92,
+    "low": 23617.19,
+    "previousClose": 24063.38,
+    "volume": 3776091000,
+    "avgVolume": 9357861550,
+    "yearHigh": 27722.75,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 20690.25,
+    "yearLowDate": "2026-03-30",
+    "pe": 24.12,
+    "marketCap": null,
+    "sma20": 24215.47,
+    "sma50": 25456.75,
+    "sma200": null,
+    "rsi14": 48.2,
+    "macdLine": -370.5209,
+    "macdSignal": -399.0176,
+    "macdHistogram": 28.4967,
+    "bollingerUpper": 25407.21,
+    "bollingerMiddle": 24215.47,
+    "bollingerLower": 23023.73,
+    "atr14": 666.78,
+    "priceHistory": [
+      {
+        "date": "2026-10-29",
+        "close": 26184.72,
+        "volume": 7405880000
+      },
+      {
+        "date": "2026-10-30",
+        "close": 25437.0,
+        "volume": 9068930000
+      },
+      {
+        "date": "2026-11-02",
+        "close": 25164.31,
+        "volume": 9146120000
+      },
+      {
+        "date": "2026-11-03",
+        "close": 25372.01,
+        "volume": 8347090000
+      },
+      {
+        "date": "2026-11-04",
+        "close": 25736.51,
+        "volume": 9953250000
+      },
+      {
+        "date": "2026-11-05",
+        "close": 24315.0,
+        "volume": 12833900000
+      },
+      {
+        "date": "2026-11-06",
+        "close": 24579.43,
+        "volume": 10621670000
+      },
+      {
+        "date": "2026-11-09",
+        "close": 25253.14,
+        "volume": 9188050000
+      },
+      {
+        "date": "2026-11-10",
+        "close": 25065.87,
+        "volume": 8145710000
+      },
+      {
+        "date": "2026-11-11",
+        "close": 25466.19,
+        "volume": 11210960000
+      },
+      {
+        "date": "2026-11-12",
+        "close": 25366.09,
+        "volume": 10336740000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 25136.27,
+        "volume": 8691350000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 24509.76,
+        "volume": 9208530000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 24328.38,
+        "volume": 9679270000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 24429.88,
+        "volume": 8260670000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 23879.2,
+        "volume": 10558810000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 22617.73,
+        "volume": 12469600000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 24089.56,
+        "volume": 11346040000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 23733.54,
+        "volume": 9222160000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 23585.8,
+        "volume": 11362660000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 24129.5,
+        "volume": 5545100000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 24479.21,
+        "volume": 11946120000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 24800.05,
+        "volume": 9503560000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 24689.01,
+        "volume": 8325980000
+      },
+      {
+        "date": "2026-12-03",
+        "close": 24773.02,
+        "volume": 11283510000
+      },
+      {
+        "date": "2026-12-04",
+        "close": 24186.78,
+        "volume": 8907170000
+      },
+      {
+        "date": "2026-12-07",
+        "close": 23826.04,
+        "volume": 8941870000
+      },
+      {
+        "date": "2026-12-08",
+        "close": 24026.11,
+        "volume": 8747100000
+      },
+      {
+        "date": "2026-12-09",
+        "close": 24063.38,
+        "volume": 9044900000
+      },
+      {
+        "date": "2026-12-10",
+        "close": 23660.11,
+        "volume": 3776091000
+      }
+    ]
+  },
+  "sp500": {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "price": 7128.75,
+    "change": -129.32,
+    "changePercent": -1.78,
+    "tradingDate": "2026-12-10",
+    "open": 7206.08,
+    "high": 7266.13,
+    "low": 7123.69,
+    "previousClose": 7258.07,
+    "volume": 945446823,
+    "avgVolume": 5047986341,
+    "yearHigh": 7844.52,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 6316.91,
+    "yearLowDate": "2026-03-30",
+    "pe": 21.59,
+    "marketCap": null,
+    "sma20": 7297.96,
+    "sma50": 7523.33,
+    "sma200": null,
+    "rsi14": 48.1,
+    "macdLine": -77.3468,
+    "macdSignal": -77.4062,
+    "macdHistogram": 0.0594,
+    "bollingerUpper": 7593.82,
+    "bollingerMiddle": 7297.96,
+    "bollingerLower": 7002.11,
+    "atr14": 142.33,
+    "priceHistory": [
+      {
+        "date": "2026-10-29",
+        "close": 7720.39,
+        "volume": 5827600000
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07,
+        "volume": 6149170000
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4,
+        "volume": 5712790000
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92,
+        "volume": 5481240000
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62,
+        "volume": 7390830000
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73,
+        "volume": 7654840000
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86,
+        "volume": 5701900000
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94,
+        "volume": 5819360000
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93,
+        "volume": 5056350000
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38,
+        "volume": 4493200000
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4,
+        "volume": 4693040000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67,
+        "volume": 4372990000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59,
+        "volume": 5152460000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53,
+        "volume": 5165100000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63,
+        "volume": 5388180000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83,
+        "volume": 5692800000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39,
+        "volume": 6679680000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17,
+        "volume": 5608530000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09,
+        "volume": 5244060000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78,
+        "volume": 5520150000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49,
+        "volume": 2936150000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73,
+        "volume": 6776830000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2,
+        "volume": 5674420000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26,
+        "volume": 5130180000
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98,
+        "volume": 5473540000
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07,
+        "volume": 4973020000
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54,
+        "volume": 5126310000
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08,
+        "volume": 4994790000
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07,
+        "volume": 5412050000
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7128.75,
+        "volume": 945446823
+      }
+    ]
+  },
+  "indicators": {
+    "vix": 23.46,
+    "vixChange": 2.73,
+    "vixHistory": [
+      19.42,
+      21.15,
+      20.83,
+      16.61,
+      28.18,
+      25.64,
+      19.92,
+      19.46,
+      17.49,
+      18.7,
+      19.3,
+      22.91,
+      25.46,
+      24.56,
+      28.44,
+      35.89,
+      26.62,
+      26.36,
+      28.29,
+      26.8,
+      23.81,
+      21.96,
+      19.26,
+      18.38,
+      18.46,
+      21.67,
+      23.26,
+      21.83,
+      20.73,
+      23.46
+    ],
+    "vixHistoryStart": "2026-10-30",
+    "vixHistoryEnd": "2026-12-10",
+    "dxy": 105.43,
+    "dxyChange": 0.78,
+    "dxyHistory": [
+      102.04,
+      101.88,
+      101.75,
+      101.87,
+      101.51,
+      101.55,
+      102.3,
+      101.65,
+      102.23,
+      102.91,
+      103.17,
+      103.41,
+      103.55,
+      103.49,
+      103.86,
+      103.9,
+      103.81,
+      104.32,
+      103.81,
+      103.67,
+      104.01,
+      104.39,
+      104.72,
+      104.84,
+      105.04,
+      104.9,
+      104.64,
+      104.74,
+      104.65,
+      105.43
+    ],
+    "dxyHistoryStart": "2026-10-29",
+    "dxyHistoryEnd": "2026-12-10",
+    "us10y": 4.94,
+    "us10yChange": 0.0,
+    "us10yHistory": [
+      4.99,
+      4.93,
+      4.89,
+      4.95,
+      4.89,
+      4.84,
+      4.86,
+      4.86,
+      4.98,
+      5.0,
+      5.1,
+      5.15,
+      5.12,
+      5.1,
+      5.07,
+      5.05,
+      4.91,
+      4.92,
+      4.9,
+      4.85,
+      4.94,
+      4.92,
+      5.05,
+      5.08,
+      5.08,
+      5.02,
+      5.0,
+      5.0,
+      4.94,
+      4.94
+    ],
+    "us10yHistoryStart": "2026-10-29",
+    "us10yHistoryEnd": "2026-12-10",
+    "us2y": 4.25,
+    "us2yChange": 0.01,
+    "us2yHistory": [
+      4.0,
+      3.97,
+      3.98,
+      4.03,
+      4.03,
+      3.99,
+      4.0,
+      4.03,
+      4.11,
+      4.11,
+      4.13,
+      4.12,
+      4.12,
+      4.14,
+      4.14,
+      4.15,
+      4.12,
+      4.15,
+      4.17,
+      4.16,
+      4.15,
+      4.15,
+      4.21,
+      4.22,
+      4.21,
+      4.22,
+      4.23,
+      4.25,
+      4.24,
+      4.25
+    ],
+    "us2yHistoryStart": "2026-10-29",
+    "us2yHistoryEnd": "2026-12-10",
+    "gold": 3765.5,
+    "goldChange": -36.3,
+    "goldHistory": [
+      4031.4,
+      3898.9,
+      3969.6,
+      3940.4,
+      4073.0,
+      4113.5,
+      4074.9,
+      4114.5,
+      4030.2,
+      4000.5,
+      3885.3,
+      3886.3,
+      3853.0,
+      3864.2,
+      3741.9,
+      3685.5,
+      3515.4,
+      3651.4,
+      3561.9,
+      3535.8,
+      3639.6,
+      3665.8,
+      3627.7,
+      3679.5,
+      3770.9,
+      3783.3,
+      3784.8,
+      3797.1,
+      3801.8,
+      3765.5
+    ],
+    "goldHistoryStart": "2026-10-29",
+    "goldHistoryEnd": "2026-12-10",
+    "oil": 81.75,
+    "oilChange": -0.26,
+    "oilHistory": [
+      102.0,
+      104.12,
+      96.46,
+      96.09,
+      88.12,
+      90.52,
+      90.83,
+      86.85,
+      86.04,
+      86.53,
+      88.74,
+      88.56,
+      85.72,
+      86.01,
+      83.26,
+      83.21,
+      83.98,
+      80.17,
+      82.05,
+      83.68,
+      83.08,
+      82.4,
+      86.41,
+      86.99,
+      84.36,
+      83.15,
+      81.59,
+      82.29,
+      82.01,
+      81.75
+    ],
+    "oilHistoryStart": "2026-10-29",
+    "oilHistoryEnd": "2026-12-10",
+    "btc": 47567.56,
+    "btcChange": -2798.24,
+    "btcHistory": [
+      73849.0,
+      71340.79,
+      68207.55,
+      63499.56,
+      65213.89,
+      65275.13,
+      64671.74,
+      62181.04,
+      62126.33,
+      59056.19,
+      60049.88,
+      61011.52,
+      61177.3,
+      59898.14,
+      60047.36,
+      60478.23,
+      59705.96,
+      59376.0,
+      59367.61,
+      59263.95,
+      59805.34,
+      59125.43,
+      53662.05,
+      45979.27,
+      42902.1,
+      45781.43,
+      47682.9,
+      47531.69,
+      50365.8,
+      47567.56
+    ],
+    "btcHistoryStart": "2026-11-10",
+    "btcHistoryEnd": "2026-12-10",
+    "eth": 1468.24,
+    "ethChange": -41.82,
+    "ethHistory": [
+      2054.19,
+      2012.16,
+      1922.76,
+      1743.75,
+      1827.38,
+      1826.88,
+      1813.03,
+      1755.71,
+      1759.19,
+      1619.74,
+      1678.04,
+      1716.5,
+      1710.55,
+      1682.95,
+      1685.01,
+      1691.55,
+      1655.63,
+      1646.29,
+      1638.29,
+      1659.29,
+      1661.55,
+      1655.63,
+      1631.36,
+      1406.26,
+      1320.51,
+      1425.59,
+      1453.35,
+      1434.28,
+      1510.06,
+      1468.24
+    ],
+    "ethHistoryStart": "2026-11-10",
+    "ethHistoryEnd": "2026-12-10"
+  },
+  "sectors": [
+    {
+      "name": "公用事业",
+      "symbol": "XLU",
+      "changePercent": -1.01
+    },
+    {
+      "name": "通信",
+      "symbol": "XLC",
+      "changePercent": -1.16
+    },
+    {
+      "name": "房地产",
+      "symbol": "XLRE",
+      "changePercent": -1.2
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "changePercent": -1.29
+    },
+    {
+      "name": "消费",
+      "symbol": "XLY",
+      "changePercent": -1.45
+    },
+    {
+      "name": "日常消费品",
+      "symbol": "XLP",
+      "changePercent": -1.61
+    },
+    {
+      "name": "医疗",
+      "symbol": "XLV",
+      "changePercent": -1.77
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "changePercent": -1.83
+    },
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "changePercent": -2.13
+    },
+    {
+      "name": "工业",
+      "symbol": "XLI",
+      "changePercent": -2.44
+    },
+    {
+      "name": "材料",
+      "symbol": "XLB",
+      "changePercent": -2.63
+    }
+  ],
+  "news": [
+    {
+      "title": "KKR outlines 2027 outlook, favoring cash flow over capital spending",
+      "summary": "Investing.com -- KKR released its 2027 Global Macro Outlook Thursday, titled \"From Escalator to Staircase,\" authored by Henry McVey, Chief Investment Officer of KKR’s Balance Sheet and Head of Global Macro and Asset Allocation.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/kkr-outlines-2027-outlook-favoring-161017984.html?.tsrc=rss",
+      "publishedAt": "Thu, 10 Dec 2026 16:10:17 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Wall Street Is Worried About the Economy in a Potential Data-Center Slowdown",
+      "summary": "Wall Street is worrying more about what higher interest rates and a data-center slowdown would mean for the economy.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/376d9cf9-354f-3381-a7e7-76c827c03ebf/wall-street-is-worried-about.html?.tsrc=rss",
+      "publishedAt": "Thu, 10 Dec 2026 16:03:41 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Can Normalized Rates and Rising Global Wealth Unlock Bank of New York Mellon’s (BNY) Next Growth Phase?",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. In the quarter, the Gabelli Value 25 Fund fell 0.56% compared to the S&P 500 Index’s 2.30% return. The letter can be downloaded here. The fund benefited from its longstanding investment in New",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/normalized-rates-rising-global-wealth-160018256.html?.tsrc=rss",
+      "publishedAt": "Thu, 10 Dec 2026 16:00:18 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Caterpillar (CAT) Pulled back Amid AI Infrastructure Pacing Scrutiny",
+      "summary": "Aristotle Capital Management, LLC, an investment management company, released its “Value Equity Strategy” fourth-quarter 2025 investor letter. A copy of the letter can be downloaded here. U.S. equity markets hit new all-time highs in Q4 2025, with the S&P 500 Index up 2.66% and the Bloomberg U.S. Ag",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-pulled-back-amid-155520835.html?.tsrc=rss",
+      "publishedAt": "Thu, 10 Dec 2026 15:55:20 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "GTA VI Online & PS Plus Pricing Power Sony Group Corporation’s (SONY) Outperformance",
+      "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. In the latest quarter, the bond market dominated discussions as the 10-year Treasury yield rose to 5.3% amidst macroeconomic and geopolitical challenges. The",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gta-vi-online-ps-plus-154936958.html?.tsrc=rss",
+      "publishedAt": "Thu, 10 Dec 2026 15:49:36 +0000",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "publishedAt": "Thu, 10 Dec 2026 14:38:40 GMT",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "publishedAt": "Thu, 10 Dec 2026 15:14:18 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+      "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "publishedAt": "Thu, 10 Dec 2026 15:37:31 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "publishedAt": "Thu, 10 Dec 2026 13:26:08 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "publishedAt": "Thu, 10 Dec 2026 15:41:20 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+      "summary": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 10 Dec 2026 16:17:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 10 Dec 2026 16:16:00 GMT",
+      "sentiment": "negative"
+    },
+    {
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "summary": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 10 Dec 2026 15:23:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts",
+      "summary": "What’s causing the months-long holdups, and what’s in store for the future",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/millions-of-taxpayers-still-havent-received-their-refunds-this-year-just-weeks-before-the-new-filing-season-starts-b78fd961?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+      "summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 10 Dec 2026 13:46:00 GMT",
+      "sentiment": "neutral"
+    }
+  ],
+  "fearGreedIndex": 5,
+  "valuation": {
+    "sp500": {
+      "pe": 21.59,
+      "forwardPE": 19.63,
+      "pePercentile1y": 37,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 14,
+      "peRangeHigh": 35,
+      "drawdown52w": -8.96,
+      "high52w": 781.62,
+      "drawdownATH": -8.96,
+      "allTimeHigh": 781.62,
+      "currentPrice": 711.6
+    },
+    "nasdaq": {
+      "pe": 24.12,
+      "forwardPE": 20.97,
+      "pePercentile1y": 36,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 18,
+      "peRangeHigh": 45,
+      "drawdown52w": -15.84,
+      "high52w": 762.86,
+      "drawdownATH": -15.84,
+      "allTimeHigh": 762.86,
+      "currentPrice": 642.03
+    }
+  },
+  "advanceDeclineRatio": null,
+  "putCallRatio": null
+}
