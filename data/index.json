@@ -2,14 +2,14 @@
   {
     "date": "2026-12-14",
     "overallSentiment": "bearish",
-    "sentimentScore": -39,
-    "nasdaqPrice": 23633.9,
-    "nasdaqChange": 299.56,
-    "nasdaqChangePercent": 1.28,
-    "sp500Price": 7103.34,
-    "sp500Change": 56.77,
-    "sp500ChangePercent": 0.81,
-    "vix": 23.43,
+    "sentimentScore": -40,
+    "nasdaqPrice": 23587.96,
+    "nasdaqChange": 253.62,
+    "nasdaqChangePercent": 1.09,
+    "sp500Price": 7066.17,
+    "sp500Change": 19.6,
+    "sp500ChangePercent": 0.28,
+    "vix": 23.25,
     "newsCount": 15
   },
   {
