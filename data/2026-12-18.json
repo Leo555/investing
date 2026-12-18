@@ -1,0 +1,877 @@
+{
+  "date": "2026-12-18",
+  "dataDate": "2026-12-17",
+  "forecastDate": "2026-12-18",
+  "timestamp": "2026-12-18T15:52:12.526343+08:00",
+  "marketStatus": "closed",
+  "overallSentiment": "bullish",
+  "sentimentScore": 20,
+  "nasdaq": {
+    "symbol": "^IXIC",
+    "name": "NASDAQ Composite",
+    "price": 24420.18,
+    "change": 971.68,
+    "changePercent": 4.14,
+    "tradingDate": "2026-12-17",
+    "open": 23881.12,
+    "high": 24424.71,
+    "low": 23860.51,
+    "previousClose": 23448.5,
+    "volume": 9652440000,
+    "avgVolume": 9757131000,
+    "yearHigh": 27722.75,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 20690.25,
+    "yearLowDate": "2026-03-30",
+    "pe": null,
+    "marketCap": null,
+    "sma20": 23904.25,
+    "sma50": 25074.1,
+    "sma200": null,
+    "rsi14": 53.0,
+    "macdLine": -383.4284,
+    "macdSignal": -419.5034,
+    "macdHistogram": 36.0749,
+    "bollingerUpper": 25034.83,
+    "bollingerMiddle": 23904.25,
+    "bollingerLower": 22773.68,
+    "atr14": 515.04,
+    "priceHistory": [
+      {
+        "date": "2026-11-05",
+        "close": 24315.0,
+        "volume": 12833900000
+      },
+      {
+        "date": "2026-11-06",
+        "close": 24579.43,
+        "volume": 10621670000
+      },
+      {
+        "date": "2026-11-09",
+        "close": 25253.14,
+        "volume": 9188050000
+      },
+      {
+        "date": "2026-11-10",
+        "close": 25065.87,
+        "volume": 8145710000
+      },
+      {
+        "date": "2026-11-11",
+        "close": 25466.19,
+        "volume": 11210960000
+      },
+      {
+        "date": "2026-11-12",
+        "close": 25366.09,
+        "volume": 10336740000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 25136.27,
+        "volume": 8691350000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 24509.76,
+        "volume": 9208530000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 24328.38,
+        "volume": 9679270000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 24429.88,
+        "volume": 8260670000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 23879.2,
+        "volume": 10558810000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 22617.73,
+        "volume": 12469600000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 24089.56,
+        "volume": 11346040000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 23733.54,
+        "volume": 9222160000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 23585.8,
+        "volume": 11362660000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 24129.5,
+        "volume": 5545100000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 24479.21,
+        "volume": 11946120000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 24800.05,
+        "volume": 9503560000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 24689.01,
+        "volume": 8325980000
+      },
+      {
+        "date": "2026-12-03",
+        "close": 24773.02,
+        "volume": 11283510000
+      },
+      {
+        "date": "2026-12-04",
+        "close": 24186.78,
+        "volume": 8907170000
+      },
+      {
+        "date": "2026-12-07",
+        "close": 23826.04,
+        "volume": 8941870000
+      },
+      {
+        "date": "2026-12-08",
+        "close": 24026.11,
+        "volume": 8747100000
+      },
+      {
+        "date": "2026-12-09",
+        "close": 24063.38,
+        "volume": 9044900000
+      },
+      {
+        "date": "2026-12-10",
+        "close": 23334.34,
+        "volume": 9375210000
+      },
+      {
+        "date": "2026-12-11",
+        "close": 23587.96,
+        "volume": 10774480000
+      },
+      {
+        "date": "2026-12-14",
+        "close": 23308.75,
+        "volume": 8671120000
+      },
+      {
+        "date": "2026-12-15",
+        "close": 23106.43,
+        "volume": 9724170000
+      },
+      {
+        "date": "2026-12-16",
+        "close": 23448.5,
+        "volume": 9740620000
+      },
+      {
+        "date": "2026-12-17",
+        "close": 24420.18,
+        "volume": 9652440000
+      }
+    ]
+  },
+  "sp500": {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "price": 7196.6,
+    "change": 222.52,
+    "changePercent": 3.19,
+    "tradingDate": "2026-12-17",
+    "open": 7055.47,
+    "high": 7198.5,
+    "low": 7055.47,
+    "previousClose": 6974.08,
+    "volume": 5906370000,
+    "avgVolume": 5520846500,
+    "yearHigh": 7844.52,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 6316.91,
+    "yearLowDate": "2026-03-30",
+    "pe": null,
+    "marketCap": null,
+    "sma20": 7187.86,
+    "sma50": 7448.3,
+    "sma200": null,
+    "rsi14": 45.2,
+    "macdLine": -113.1209,
+    "macdSignal": -96.7752,
+    "macdHistogram": -16.3457,
+    "bollingerUpper": 7500.17,
+    "bollingerMiddle": 7187.86,
+    "bollingerLower": 6875.54,
+    "atr14": 116.32,
+    "priceHistory": [
+      {
+        "date": "2026-11-05",
+        "close": 7353.73,
+        "volume": 7654840000
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86,
+        "volume": 5701900000
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94,
+        "volume": 5819360000
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93,
+        "volume": 5056350000
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38,
+        "volume": 4493200000
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4,
+        "volume": 4693040000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67,
+        "volume": 4372990000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59,
+        "volume": 5152460000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53,
+        "volume": 5165100000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63,
+        "volume": 5388180000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83,
+        "volume": 5692800000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39,
+        "volume": 6679680000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17,
+        "volume": 5608530000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09,
+        "volume": 5244060000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78,
+        "volume": 5520150000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49,
+        "volume": 2936150000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73,
+        "volume": 6776830000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2,
+        "volume": 5674420000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26,
+        "volume": 5130180000
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98,
+        "volume": 5473540000
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07,
+        "volume": 4973020000
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54,
+        "volume": 5126310000
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08,
+        "volume": 4994790000
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07,
+        "volume": 5412050000
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57,
+        "volume": 5421020000
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17,
+        "volume": 6409710000
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58,
+        "volume": 5560250000
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46,
+        "volume": 5800150000
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08,
+        "volume": 6076920000
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6,
+        "volume": 5906370000
+      }
+    ]
+  },
+  "indicators": {
+    "vix": 20.38,
+    "vixChange": -3.39,
+    "vixHistory": [
+      25.64,
+      19.92,
+      19.46,
+      17.49,
+      18.7,
+      19.3,
+      22.91,
+      25.46,
+      24.56,
+      28.44,
+      35.89,
+      26.62,
+      26.36,
+      28.29,
+      26.8,
+      23.81,
+      21.96,
+      19.26,
+      18.38,
+      18.46,
+      21.67,
+      23.26,
+      21.83,
+      20.73,
+      26.23,
+      23.25,
+      24.61,
+      25.4,
+      23.77,
+      20.38
+    ],
+    "vixHistoryStart": "2026-11-06",
+    "vixHistoryEnd": "2026-12-17",
+    "dxy": 106.08,
+    "dxyChange": 0.03,
+    "dxyHistory": [
+      102.3,
+      101.65,
+      102.23,
+      102.91,
+      103.17,
+      103.41,
+      103.55,
+      103.49,
+      103.86,
+      103.9,
+      103.81,
+      104.32,
+      103.81,
+      103.67,
+      104.01,
+      104.39,
+      104.72,
+      104.84,
+      105.04,
+      104.9,
+      104.64,
+      104.74,
+      104.65,
+      105.67,
+      105.51,
+      105.92,
+      105.72,
+      106.62,
+      106.05,
+      106.08
+    ],
+    "dxyHistoryStart": "2026-11-06",
+    "dxyHistoryEnd": "2026-12-18",
+    "us10y": 4.97,
+    "us10yChange": 0.08,
+    "us10yHistory": [
+      4.84,
+      4.86,
+      4.86,
+      4.98,
+      5.0,
+      5.1,
+      5.15,
+      5.12,
+      5.1,
+      5.07,
+      5.05,
+      4.91,
+      4.92,
+      4.9,
+      4.85,
+      4.94,
+      4.92,
+      5.05,
+      5.08,
+      5.08,
+      5.02,
+      5.0,
+      5.0,
+      4.94,
+      4.93,
+      4.88,
+      4.86,
+      4.84,
+      4.89,
+      4.97
+    ],
+    "us10yHistoryStart": "2026-11-05",
+    "us10yHistoryEnd": "2026-12-17",
+    "us2y": 4.28,
+    "us2yChange": 0.0,
+    "us2yHistory": [
+      3.99,
+      4.0,
+      4.03,
+      4.11,
+      4.11,
+      4.13,
+      4.12,
+      4.12,
+      4.14,
+      4.14,
+      4.15,
+      4.12,
+      4.15,
+      4.17,
+      4.16,
+      4.15,
+      4.15,
+      4.21,
+      4.22,
+      4.21,
+      4.22,
+      4.23,
+      4.25,
+      4.24,
+      4.24,
+      4.24,
+      4.26,
+      4.27,
+      4.28,
+      4.28
+    ],
+    "us2yHistoryStart": "2026-11-05",
+    "us2yHistoryEnd": "2026-12-17",
+    "gold": 3686.4,
+    "goldChange": -48.2,
+    "goldHistory": [
+      4074.9,
+      4114.5,
+      4030.2,
+      4000.5,
+      3885.3,
+      3886.3,
+      3853.0,
+      3864.2,
+      3741.9,
+      3685.5,
+      3515.4,
+      3651.4,
+      3561.9,
+      3535.8,
+      3639.6,
+      3665.8,
+      3627.7,
+      3679.5,
+      3770.9,
+      3783.3,
+      3784.8,
+      3797.1,
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6,
+      3738.1,
+      3638.8,
+      3734.6,
+      3686.4
+    ],
+    "goldHistoryStart": "2026-11-06",
+    "goldHistoryEnd": "2026-12-18",
+    "oil": 80.67,
+    "oilChange": -0.84,
+    "oilHistory": [
+      90.83,
+      86.85,
+      86.04,
+      86.53,
+      88.74,
+      88.56,
+      85.72,
+      86.01,
+      83.26,
+      83.21,
+      83.98,
+      80.17,
+      82.05,
+      83.68,
+      83.08,
+      82.4,
+      86.41,
+      86.99,
+      84.36,
+      83.15,
+      81.59,
+      82.29,
+      82.01,
+      81.91,
+      77.2,
+      77.52,
+      76.08,
+      78.34,
+      81.51,
+      80.67
+    ],
+    "oilHistoryStart": "2026-11-06",
+    "oilHistoryEnd": "2026-12-18",
+    "btc": 44841.72,
+    "btcChange": -836.62,
+    "btcHistory": [
+      62126.33,
+      59056.19,
+      60049.88,
+      61011.52,
+      61177.3,
+      59898.14,
+      60047.36,
+      60478.23,
+      59705.96,
+      59376.0,
+      59367.61,
+      59263.95,
+      59805.34,
+      59125.43,
+      53662.05,
+      45979.27,
+      42902.1,
+      45781.43,
+      47682.9,
+      47531.69,
+      50365.8,
+      46950.77,
+      46766.27,
+      48035.49,
+      47804.52,
+      45259.0,
+      45030.14,
+      43867.87,
+      45678.34,
+      44841.72
+    ],
+    "btcHistoryStart": "2026-11-18",
+    "btcHistoryEnd": "2026-12-18",
+    "eth": 1431.3,
+    "ethChange": -40.92,
+    "ethHistory": [
+      1759.19,
+      1619.74,
+      1678.04,
+      1716.5,
+      1710.55,
+      1682.95,
+      1685.01,
+      1691.55,
+      1655.63,
+      1646.29,
+      1638.29,
+      1659.29,
+      1661.55,
+      1655.63,
+      1631.36,
+      1406.26,
+      1320.51,
+      1425.59,
+      1453.35,
+      1434.28,
+      1510.06,
+      1449.32,
+      1445.06,
+      1468.63,
+      1473.38,
+      1373.51,
+      1401.8,
+      1353.96,
+      1472.22,
+      1431.3
+    ],
+    "ethHistoryStart": "2026-11-18",
+    "ethHistoryEnd": "2026-12-18"
+  },
+  "sectors": [
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "changePercent": 5.71
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "changePercent": 2.62
+    },
+    {
+      "name": "工业",
+      "symbol": "XLI",
+      "changePercent": 2.2
+    },
+    {
+      "name": "通信",
+      "symbol": "XLC",
+      "changePercent": 2.13
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "changePercent": 2.03
+    },
+    {
+      "name": "公用事业",
+      "symbol": "XLU",
+      "changePercent": 1.81
+    },
+    {
+      "name": "消费",
+      "symbol": "XLY",
+      "changePercent": 1.79
+    },
+    {
+      "name": "材料",
+      "symbol": "XLB",
+      "changePercent": 1.11
+    },
+    {
+      "name": "房地产",
+      "symbol": "XLRE",
+      "changePercent": 1.03
+    },
+    {
+      "name": "医疗",
+      "symbol": "XLV",
+      "changePercent": 0.83
+    },
+    {
+      "name": "日常消费品",
+      "symbol": "XLP",
+      "changePercent": 0.34
+    }
+  ],
+  "news": [
+    {
+      "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
+      "summary": "Bloomberg's Eric Balchunas sees a Bitcoin ETF slump like QQQ's in 2002 as Fed hikes hit stocks. Why the funds may endure.",
+      "source": "Yahoo Finance",
+      "url": "https://beincrypto.com/bitcoin-etf-slump-mirrors-qqq-2002/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "publishedAt": "Fri, 18 Dec 2026 06:00:00 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
+      "summary": "Wall Street spent 2026 fixated on geopolitical conflict and interest rates, but rising profit forecasts might matter far more for 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/17/wars-fed-hikes-and-3-negative-jobs-reports-couldn-t-stop-s-and-p-500-earnings-estimates-from-rising/?.tsrc=rss",
+      "publishedAt": "Fri, 18 Dec 2026 04:50:02 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high",
+      "summary": "Investing.com-- Asian stock markets were mixed on Friday amid renewed concerns over artificial intelligence investments, while investors digested the Bank of Japan’s decision to raise interest rates to their highest level in 31 years.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-tracking-wall-041215199.html?.tsrc=rss",
+      "publishedAt": "Fri, 18 Dec 2026 04:12:15 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Bill Ackman Just Called the Market Bottom. Time To Buy?",
+      "summary": "Stocks soared on Thursday following Ackman's post on Wednesday.",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/17/bill-ackman-just-called-the-market-bottom-time-to-buy/?.tsrc=rss",
+      "publishedAt": "Fri, 18 Dec 2026 03:20:02 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Morgan Stanley's Toomey Calls Peak Pessimism While the Fed Projects More Hikes",
+      "summary": "Morgan Stanley's Chris Toomey calls peak pessimism in stocks, but the Fed's projected 2027 hikes test his bullish case.",
+      "source": "Yahoo Finance",
+      "url": "https://beincrypto.com/toomey-peak-pessimism-markets-fed-hikes/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "publishedAt": "Fri, 18 Dec 2026 03:02:00 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "publishedAt": "Thu, 17 Dec 2026 21:15:30 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "publishedAt": "Fri, 18 Dec 2026 06:19:28 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "publishedAt": "Thu, 17 Dec 2026 23:21:06 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "publishedAt": "Fri, 18 Dec 2026 07:24:26 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "publishedAt": "Fri, 18 Dec 2026 03:58:03 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "summary": "Revenue drops again, with particular weakness in Greater China.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 18 Dec 2026 02:46:00 GMT",
+      "sentiment": "negative"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "“I cannot get my head around spending.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 18 Dec 2026 01:45:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 18 Dec 2026 01:07:00 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary": "“He’s promised to pay me back in full by the end of March.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 17 Dec 2026 23:18:00 GMT",
+      "sentiment": "neutral"
+    }
+  ],
+  "fearGreedIndex": 10,
+  "valuation": {
+    "sp500": {
+      "pe": null,
+      "forwardPE": null,
+      "pePercentile1y": 40,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 14,
+      "peRangeHigh": 35,
+      "drawdown52w": -7.99,
+      "high52w": 781.62,
+      "drawdownATH": -7.99,
+      "allTimeHigh": 781.62,
+      "currentPrice": 719.14
+    },
+    "nasdaq": {
+      "pe": null,
+      "forwardPE": null,
+      "pePercentile1y": 45,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 18,
+      "peRangeHigh": 45,
+      "drawdown52w": -12.51,
+      "high52w": 762.86,
+      "drawdownATH": -12.51,
+      "allTimeHigh": 762.86,
+      "currentPrice": 667.39
+    }
+  },
+  "advanceDeclineRatio": null,
+  "putCallRatio": null
+}
