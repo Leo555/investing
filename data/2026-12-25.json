@@ -1,0 +1,877 @@
+{
+  "date": "2026-12-25",
+  "dataDate": "2026-12-24",
+  "forecastDate": "2026-12-25",
+  "timestamp": "2026-12-25T16:42:56.593752+08:00",
+  "marketStatus": "closed",
+  "overallSentiment": "bullish",
+  "sentimentScore": 30,
+  "nasdaq": {
+    "symbol": "^IXIC",
+    "name": "NASDAQ Composite",
+    "price": 25187.15,
+    "change": 158.19,
+    "changePercent": 0.63,
+    "tradingDate": "2026-12-24",
+    "open": 25111.05,
+    "high": 25258.41,
+    "low": 25108.72,
+    "previousClose": 25028.96,
+    "volume": 6351610000,
+    "avgVolume": 9205765500,
+    "yearHigh": 27722.75,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 20690.25,
+    "yearLowDate": "2026-03-30",
+    "pe": 25.57,
+    "marketCap": null,
+    "sma20": 24252.34,
+    "sma50": 24857.4,
+    "sma200": null,
+    "rsi14": 60.7,
+    "macdLine": 23.2642,
+    "macdSignal": -268.1854,
+    "macdHistogram": 291.4496,
+    "bollingerUpper": 25515.14,
+    "bollingerMiddle": 24252.34,
+    "bollingerLower": 22989.54,
+    "atr14": 502.22,
+    "priceHistory": [
+      {
+        "date": "2026-11-12",
+        "close": 25366.09,
+        "volume": 10336740000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 25136.27,
+        "volume": 8691350000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 24509.76,
+        "volume": 9208530000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 24328.38,
+        "volume": 9679270000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 24429.88,
+        "volume": 8260670000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 23879.2,
+        "volume": 10558810000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 22617.73,
+        "volume": 12469600000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 24089.56,
+        "volume": 11346040000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 23733.54,
+        "volume": 9222160000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 23585.8,
+        "volume": 11362660000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 24129.5,
+        "volume": 5545100000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 24479.21,
+        "volume": 11946120000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 24800.05,
+        "volume": 9503560000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 24689.01,
+        "volume": 8325980000
+      },
+      {
+        "date": "2026-12-03",
+        "close": 24773.02,
+        "volume": 11283510000
+      },
+      {
+        "date": "2026-12-04",
+        "close": 24186.78,
+        "volume": 8907170000
+      },
+      {
+        "date": "2026-12-07",
+        "close": 23826.04,
+        "volume": 8941870000
+      },
+      {
+        "date": "2026-12-08",
+        "close": 24026.11,
+        "volume": 8747100000
+      },
+      {
+        "date": "2026-12-09",
+        "close": 24063.38,
+        "volume": 9044900000
+      },
+      {
+        "date": "2026-12-10",
+        "close": 23334.34,
+        "volume": 9375210000
+      },
+      {
+        "date": "2026-12-11",
+        "close": 23587.96,
+        "volume": 10774480000
+      },
+      {
+        "date": "2026-12-14",
+        "close": 23308.75,
+        "volume": 8671120000
+      },
+      {
+        "date": "2026-12-15",
+        "close": 23106.43,
+        "volume": 9724170000
+      },
+      {
+        "date": "2026-12-16",
+        "close": 23448.5,
+        "volume": 9740620000
+      },
+      {
+        "date": "2026-12-17",
+        "close": 24420.18,
+        "volume": 9652440000
+      },
+      {
+        "date": "2026-12-18",
+        "close": 24888.18,
+        "volume": 13357710000
+      },
+      {
+        "date": "2026-12-21",
+        "close": 25017.28,
+        "volume": 9063950000
+      },
+      {
+        "date": "2026-12-22",
+        "close": 24745.98,
+        "volume": 7923070000
+      },
+      {
+        "date": "2026-12-23",
+        "close": 25028.96,
+        "volume": 7235620000
+      },
+      {
+        "date": "2026-12-24",
+        "close": 25187.15,
+        "volume": 6351610000
+      }
+    ]
+  },
+  "sp500": {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "price": 7430.93,
+    "change": 52.49,
+    "changePercent": 0.71,
+    "tradingDate": "2026-12-24",
+    "open": 7396.35,
+    "high": 7436.59,
+    "low": 7393.87,
+    "previousClose": 7378.44,
+    "volume": 2065920000,
+    "avgVolume": 5344833000,
+    "yearHigh": 7844.52,
+    "yearHighDate": "2026-10-06",
+    "yearLow": 6316.91,
+    "yearLowDate": "2026-03-30",
+    "pe": 22.46,
+    "marketCap": null,
+    "sma20": 7241.39,
+    "sma50": 7405.69,
+    "sma200": null,
+    "rsi14": 56.0,
+    "macdLine": -18.2583,
+    "macdSignal": -83.0402,
+    "macdHistogram": 64.7819,
+    "bollingerUpper": 7558.21,
+    "bollingerMiddle": 7241.39,
+    "bollingerLower": 6924.57,
+    "atr14": 116.55,
+    "priceHistory": [
+      {
+        "date": "2026-11-12",
+        "close": 7592.4,
+        "volume": 4693040000
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67,
+        "volume": 4372990000
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59,
+        "volume": 5152460000
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53,
+        "volume": 5165100000
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63,
+        "volume": 5388180000
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83,
+        "volume": 5692800000
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39,
+        "volume": 6679680000
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17,
+        "volume": 5608530000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09,
+        "volume": 5244060000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78,
+        "volume": 5520150000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49,
+        "volume": 2936150000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73,
+        "volume": 6776830000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2,
+        "volume": 5674420000
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26,
+        "volume": 5130180000
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98,
+        "volume": 5473540000
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07,
+        "volume": 4973020000
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54,
+        "volume": 5126310000
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08,
+        "volume": 4994790000
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07,
+        "volume": 5412050000
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57,
+        "volume": 5421020000
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17,
+        "volume": 6409710000
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58,
+        "volume": 5560250000
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46,
+        "volume": 5800150000
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08,
+        "volume": 6076920000
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6,
+        "volume": 5906370000
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33,
+        "volume": 8882850000
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16,
+        "volume": 5255780000
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07,
+        "volume": 5006810000
+      },
+      {
+        "date": "2026-12-23",
+        "close": 7378.44,
+        "volume": 4013590000
+      },
+      {
+        "date": "2026-12-24",
+        "close": 7430.93,
+        "volume": 2065920000
+      }
+    ]
+  },
+  "indicators": {
+    "vix": 14.82,
+    "vixChange": -0.86,
+    "vixHistory": [
+      19.3,
+      22.91,
+      25.46,
+      24.56,
+      28.44,
+      35.89,
+      26.62,
+      26.36,
+      28.29,
+      26.8,
+      23.81,
+      21.96,
+      19.26,
+      18.38,
+      18.46,
+      21.67,
+      23.26,
+      21.83,
+      20.73,
+      26.23,
+      23.25,
+      24.61,
+      25.4,
+      23.77,
+      20.38,
+      17.39,
+      17.0,
+      17.35,
+      15.68,
+      14.82
+    ],
+    "vixHistoryStart": "2026-11-13",
+    "vixHistoryEnd": "2026-12-24",
+    "dxy": 106.06,
+    "dxyChange": -0.31,
+    "dxyHistory": [
+      103.17,
+      103.41,
+      103.55,
+      103.49,
+      103.86,
+      103.9,
+      103.81,
+      104.32,
+      103.81,
+      103.67,
+      104.01,
+      104.39,
+      104.72,
+      104.84,
+      105.04,
+      104.9,
+      104.64,
+      104.74,
+      104.65,
+      105.67,
+      105.51,
+      105.92,
+      105.72,
+      106.62,
+      106.05,
+      106.29,
+      106.16,
+      106.11,
+      106.37,
+      106.06
+    ],
+    "dxyHistoryStart": "2026-11-12",
+    "dxyHistoryEnd": "2026-12-24",
+    "us10y": 5.03,
+    "us10yChange": 0.0,
+    "us10yHistory": [
+      5.1,
+      5.15,
+      5.12,
+      5.1,
+      5.07,
+      5.05,
+      4.91,
+      4.92,
+      4.9,
+      4.85,
+      4.94,
+      4.92,
+      5.05,
+      5.08,
+      5.08,
+      5.02,
+      5.0,
+      5.0,
+      4.94,
+      4.93,
+      4.88,
+      4.86,
+      4.84,
+      4.89,
+      4.97,
+      4.98,
+      5.01,
+      5.01,
+      5.03,
+      5.03
+    ],
+    "us10yHistoryStart": "2026-11-12",
+    "us10yHistoryEnd": "2026-12-24",
+    "us2y": 4.33,
+    "us2yChange": -0.01,
+    "us2yHistory": [
+      4.13,
+      4.12,
+      4.12,
+      4.14,
+      4.14,
+      4.15,
+      4.12,
+      4.15,
+      4.17,
+      4.16,
+      4.15,
+      4.15,
+      4.21,
+      4.22,
+      4.21,
+      4.22,
+      4.23,
+      4.25,
+      4.24,
+      4.24,
+      4.24,
+      4.26,
+      4.27,
+      4.28,
+      4.28,
+      4.29,
+      4.3,
+      4.33,
+      4.34,
+      4.33
+    ],
+    "us2yHistoryStart": "2026-11-12",
+    "us2yHistoryEnd": "2026-12-24",
+    "gold": 3646.7,
+    "goldChange": 28.1,
+    "goldHistory": [
+      3885.3,
+      3886.3,
+      3853.0,
+      3864.2,
+      3741.9,
+      3685.5,
+      3515.4,
+      3651.4,
+      3561.9,
+      3535.8,
+      3639.6,
+      3665.8,
+      3627.7,
+      3679.5,
+      3770.9,
+      3783.3,
+      3784.8,
+      3797.1,
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6,
+      3738.1,
+      3638.8,
+      3734.6,
+      3677.9,
+      3635.9,
+      3607.3,
+      3618.6,
+      3646.7
+    ],
+    "goldHistoryStart": "2026-11-12",
+    "goldHistoryEnd": "2026-12-24",
+    "oil": 80.93,
+    "oilChange": -0.36,
+    "oilHistory": [
+      88.74,
+      88.56,
+      85.72,
+      86.01,
+      83.26,
+      83.21,
+      83.98,
+      80.17,
+      82.05,
+      83.68,
+      83.08,
+      82.4,
+      86.41,
+      86.99,
+      84.36,
+      83.15,
+      81.59,
+      82.29,
+      82.01,
+      81.91,
+      77.2,
+      77.52,
+      76.08,
+      78.34,
+      81.51,
+      81.25,
+      81.94,
+      84.34,
+      81.29,
+      80.93
+    ],
+    "oilHistoryStart": "2026-11-12",
+    "oilHistoryEnd": "2026-12-24",
+    "btc": 49840.25,
+    "btcChange": 807.04,
+    "btcHistory": [
+      60478.23,
+      59705.96,
+      59376.0,
+      59367.61,
+      59263.95,
+      59805.34,
+      59125.43,
+      53662.05,
+      45979.27,
+      42902.1,
+      45781.43,
+      47682.9,
+      47531.69,
+      50365.8,
+      46950.77,
+      46766.27,
+      48035.49,
+      47804.52,
+      45259.0,
+      45030.14,
+      43867.87,
+      45678.34,
+      45692.96,
+      47129.14,
+      45949.88,
+      45075.76,
+      48722.93,
+      46982.26,
+      49033.21,
+      49840.25
+    ],
+    "btcHistoryStart": "2026-11-25",
+    "btcHistoryEnd": "2026-12-25",
+    "eth": 1585.94,
+    "ethChange": 29.2,
+    "ethHistory": [
+      1691.55,
+      1655.63,
+      1646.29,
+      1638.29,
+      1659.29,
+      1661.55,
+      1655.63,
+      1631.36,
+      1406.26,
+      1320.51,
+      1425.59,
+      1453.35,
+      1434.28,
+      1510.06,
+      1449.32,
+      1445.06,
+      1468.63,
+      1473.38,
+      1373.51,
+      1401.8,
+      1353.96,
+      1472.22,
+      1518.91,
+      1561.17,
+      1524.44,
+      1483.38,
+      1564.49,
+      1516.95,
+      1556.74,
+      1585.94
+    ],
+    "ethHistoryStart": "2026-11-25",
+    "ethHistoryEnd": "2026-12-25"
+  },
+  "sectors": [
+    {
+      "name": "通信",
+      "symbol": "XLC",
+      "changePercent": 1.21
+    },
+    {
+      "name": "房地产",
+      "symbol": "XLRE",
+      "changePercent": 1.19
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "changePercent": 1.04
+    },
+    {
+      "name": "医疗",
+      "symbol": "XLV",
+      "changePercent": 0.96
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "changePercent": 0.88
+    },
+    {
+      "name": "材料",
+      "symbol": "XLB",
+      "changePercent": 0.85
+    },
+    {
+      "name": "公用事业",
+      "symbol": "XLU",
+      "changePercent": 0.78
+    },
+    {
+      "name": "日常消费品",
+      "symbol": "XLP",
+      "changePercent": 0.72
+    },
+    {
+      "name": "工业",
+      "symbol": "XLI",
+      "changePercent": 0.65
+    },
+    {
+      "name": "消费",
+      "symbol": "XLY",
+      "changePercent": 0.52
+    },
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "changePercent": 0.45
+    }
+  ],
+  "news": [
+    {
+      "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns",
+      "summary": "Mary Ann Bartels is concerned the S&P 500 could test its March low, while JPMorgan and Goldman Sachs differ on 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://beincrypto.com/sp-500-march-low-retest-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "publishedAt": "Fri, 25 Dec 2026 08:00:00 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+      "summary": "One of the more interesting developments in the US stock market toward the end of 2026 has been the divergence between share prices and corporate earnings expectations. According to FactSet’s December 18 Earnings Insight report, the S&P 500 declined 5.9% from the end of September, despite its forwar",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
+      "publishedAt": "Fri, 25 Dec 2026 03:47:22 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
+      "publishedAt": "Fri, 25 Dec 2026 01:05:02 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+      "summary": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation reinforced expectations for further Federal Reserve rate increases in 2027.",
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+      "publishedAt": "Fri, 25 Dec 2026 00:22:28 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+      "publishedAt": "Thu, 24 Dec 2026 23:48:01 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "publishedAt": "Fri, 25 Dec 2026 00:22:25 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Business is booming in the year-round Christmas town",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "publishedAt": "Thu, 24 Dec 2026 22:35:24 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "publishedAt": "Thu, 24 Dec 2026 16:34:28 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "publishedAt": "Thu, 24 Dec 2026 14:18:35 GMT",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "publishedAt": "Fri, 25 Dec 2026 02:26:05 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 24 Dec 2026 22:15:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 24 Dec 2026 21:15:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 24 Dec 2026 21:03:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+      "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "publishedAt": "Thu, 24 Dec 2026 20:30:00 GMT",
+      "sentiment": "neutral"
+    }
+  ],
+  "fearGreedIndex": 15,
+  "valuation": {
+    "sp500": {
+      "pe": 22.46,
+      "forwardPE": 20.42,
+      "pePercentile1y": 55,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 14,
+      "peRangeHigh": 35,
+      "drawdown52w": -5.3,
+      "high52w": 781.62,
+      "drawdownATH": -5.3,
+      "allTimeHigh": 781.62,
+      "currentPrice": 740.23
+    },
+    "nasdaq": {
+      "pe": 25.57,
+      "forwardPE": 22.23,
+      "pePercentile1y": 49,
+      "pePercentile5y": null,
+      "pePercentile10y": null,
+      "peRangeLow": 18,
+      "peRangeHigh": 45,
+      "drawdown52w": -10.75,
+      "high52w": 762.86,
+      "drawdownATH": -10.75,
+      "allTimeHigh": 762.86,
+      "currentPrice": 680.84
+    }
+  },
+  "advanceDeclineRatio": null,
+  "putCallRatio": null
+}
