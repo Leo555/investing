@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-31",
+    "overallSentiment": "neutral",
+    "sentimentScore": 7,
+    "nasdaqPrice": 24729.82,
+    "nasdaqChange": -206.51,
+    "nasdaqChangePercent": -0.83,
+    "sp500Price": 7331.44,
+    "sp500Change": -61.96,
+    "sp500ChangePercent": -0.84,
+    "vix": 17.82,
+    "newsCount": 15
+  },
+  {
     "date": "2026-12-30",
     "overallSentiment": "bullish",
     "sentimentScore": 17,
