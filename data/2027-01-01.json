@@ -2,10 +2,10 @@
   "date": "2027-01-01",
   "dataDate": "2026-12-31",
   "forecastDate": "2027-01-01",
-  "timestamp": "2027-01-01T17:26:28.106357+08:00",
+  "timestamp": "2027-01-02T16:51:58.340031+08:00",
   "marketStatus": "closed",
   "overallSentiment": "neutral",
-  "sentimentScore": 1,
+  "sentimentScore": 2,
   "nasdaq": {
     "symbol": "^IXIC",
     "name": "NASDAQ Composite",
@@ -589,10 +589,9 @@
     ],
     "oilHistoryStart": "2026-11-18",
     "oilHistoryEnd": "2026-12-31",
-    "btc": 49437.62,
-    "btcChange": -97.02,
+    "btc": 46805.99,
+    "btcChange": -724.98,
     "btcHistory": [
-      53662.05,
       45979.27,
       42902.1,
       45781.43,
@@ -621,14 +620,14 @@
       48113.21,
       49607.31,
       49534.64,
-      49437.62
+      47530.97,
+      46805.99
     ],
-    "btcHistoryStart": "2026-12-02",
-    "btcHistoryEnd": "2027-01-01",
-    "eth": 1603.95,
-    "ethChange": -1.26,
+    "btcHistoryStart": "2026-12-03",
+    "btcHistoryEnd": "2027-01-02",
+    "eth": 1519.46,
+    "ethChange": -42.02,
     "ethHistory": [
-      1631.36,
       1406.26,
       1320.51,
       1425.59,
@@ -657,10 +656,11 @@
       1537.56,
       1579.29,
       1605.21,
-      1603.95
+      1561.48,
+      1519.46
     ],
-    "ethHistoryStart": "2026-12-02",
-    "ethHistoryEnd": "2027-01-01"
+    "ethHistoryStart": "2026-12-03",
+    "ethHistoryEnd": "2027-01-02"
   },
   "sectors": [
     {
@@ -721,43 +721,67 @@
   ],
   "news": [
     {
-      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
-      "summary": "ASML is expensive for all the right reasons.",
+      "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
+      "summary": "Bitmine's Tom Lee expects the Fed to spare the AI boom. See what 6 dot-com hikes did, and if Bitcoin could gain.",
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
-      "publishedAt": "Fri, 01 Jan 2027 08:35:01 +0000",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Our five-step guide to smart investing in 2027",
-      "summary": "After a steady period of market gains, 2026 tested investors’ nerves.",
-      "source": "Yahoo Finance",
-      "url": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
-      "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "url": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "publishedAt": "Sat, 02 Jan 2027 04:32:42 +0000",
       "sentiment": "positive"
     },
     {
-      "title": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
-      "summary": "What happened to the economy after the two averages crossed made a big difference in how stocks performed.",
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+      "summary": "The market is already swinging back up after falling in October.",
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/?.tsrc=rss",
-      "publishedAt": "Fri, 01 Jan 2027 02:57:02 +0000",
+      "url": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
+      "publishedAt": "Sat, 02 Jan 2027 00:50:02 +0000",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Every major Wall Street S&P 500 price target for 2027",
+      "summary": "Goldman sees 8,700 and JPMorgan sees 7,700. Here’s where 16 other Wall Street targets land after a rough end to 2026.",
+      "source": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+      "publishedAt": "Fri, 01 Jan 2027 21:50:35 +0000",
       "sentiment": "neutral"
     },
     {
-      "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
-      "summary": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far.",
+      "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+      "summary": "As U.S. trade tensions with China escalate, investors found rare-earth stocks especially alluring.",
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
-      "publishedAt": "Thu, 31 Dec 2026 22:53:01 +0000",
+      "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+      "publishedAt": "Fri, 01 Jan 2027 21:20:02 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+      "summary": "Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+      "publishedAt": "Fri, 01 Jan 2027 20:12:24 +0000",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "publishedAt": "Sat, 02 Jan 2027 08:16:55 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "publishedAt": "Fri, 01 Jan 2027 17:22:10 GMT",
       "sentiment": "neutral"
     },
     {
-      "title": "BC-Select Stock Indices",
-      "summary": "NEW YORK (AP) — Prices as of 5:30:00 PM Thursday, December 31. Change High Low  Dow Jones 15 Utilities 1093.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223015423.html?.tsrc=rss",
-      "publishedAt": "Thu, 31 Dec 2026 22:30:15 +0000",
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "publishedAt": "Fri, 01 Jan 2027 05:01:01 GMT",
       "sentiment": "positive"
     },
     {
@@ -769,22 +793,6 @@
       "sentiment": "positive"
     },
     {
-      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-      "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-      "publishedAt": "Fri, 01 Jan 2027 05:01:01 GMT",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "publishedAt": "Fri, 01 Jan 2027 08:05:30 GMT",
-      "sentiment": "neutral"
-    },
-    {
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
       "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
       "source": "CNBC",
@@ -793,55 +801,47 @@
       "sentiment": "neutral"
     },
     {
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "publishedAt": "Thu, 31 Dec 2026 21:18:13 GMT",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "publishedAt": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "sentiment": "positive"
+    },
+    {
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "summary": "“After we married, we both started saving for retirement.”",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 01 Jan 2027 20:30:00 GMT",
       "sentiment": "neutral"
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "publishedAt": "Thu, 31 Dec 2026 23:45:00 GMT",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 01 Jan 2027 18:04:00 GMT",
       "sentiment": "negative"
     },
     {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "publishedAt": "Thu, 31 Dec 2026 23:31:00 GMT",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 01 Jan 2027 18:00:00 GMT",
       "sentiment": "neutral"
     },
     {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "publishedAt": "Thu, 31 Dec 2026 23:15:00 GMT",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "publishedAt": "Thu, 31 Dec 2026 23:07:00 GMT",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-      "publishedAt": "Thu, 31 Dec 2026 20:59:00 GMT",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "publishedAt": "Fri, 01 Jan 2027 17:45:00 GMT",
       "sentiment": "neutral"
     }
   ],
-  "fearGreedIndex": 19,
+  "fearGreedIndex": 12,
   "valuation": {
     "sp500": {
       "pe": 21.95,
